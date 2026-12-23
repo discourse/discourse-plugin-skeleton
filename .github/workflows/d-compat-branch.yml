@@ -1,9 +1,12 @@
-name: Create new d-compat branch
+name: Sync d-compat
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
